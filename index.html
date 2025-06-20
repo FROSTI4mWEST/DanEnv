@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>DANENV - Laboratory Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="tailwind-script.js"></script>
+    <link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div id="page-loader" class="fixed inset-0 z-50 flex items-center justify-center bg-dark transition-opacity duration-500">
+        <div class="relative w-32 h-32">
+            <div class="absolute inset-0 rounded-full border-4 border-t-primary border-r-secondary border-b-neon border-l-transparent animate-spin"></div>
+            <div class="absolute inset-4 rounded-full border-4 border-t-secondary border-r-neon border-b-primary border-l-transparent animate-spin animation-delay-200"></div>
+            <div class="absolute inset-8 rounded-full border-4 border-t-neon border-r-primary border-b-secondary border-l-transparent animate-spin animation-delay-400"></div>
+            <div class="absolute inset-12 flex items-center justify-center">
+                <div class="w-8 h-8 bg-primary rounded-full animate-pulse"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 py-4 px-4 md:px-8 bg-dark/80 backdrop-blur-sm border-b border-mid transition-all">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-primary w-10 h-10 rounded-full mr-3 shadow-lg shadow-primary/30"></div>
+                <h1 class="text-2xl font-bold tracking-tight text-primary font-orbitron neon-text">DANENV</h1>
+            </div>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="#hero" class="nav-item text-light hover:text-primary">Home</a>
+                <a href="#services" class="nav-item text-light hover:text-primary">Services</a>
+                <a href="#about" class="nav-item text-light hover:text-primary">About</a>
+                <a href="#stats" class="nav-item text-light hover:text-primary">Experience</a>
+                <a href="#contact" class="nav-item text-light hover:text-primary">Contact</a>
+            </div>
+            
+            <a href="tel:+233 30 000 0000" class="btn-glow bg-primary text-dark py-2 px-6 rounded-full font-semibold hover:bg-secondary transition-all"><i class="fas fa-phone mr-2"></i>Call Us</a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-xl text-light">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center pt-20 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="text-center md:text-left z-10">
+                <span class="inline-block py-1 px-4 bg-mid rounded-full text-primary font-semibold mb-4 border border-primary/30">Laboratory Excellence</span>
+                <h1 class="hero-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
+                    <span class="block text-light mb-2">Precision in</span>
+                    <span class="hero-gradient bg-clip-text text-transparent">Scientific Solutions</span>
+                </h1>
+                <p class="text-xl text-light/80 mb-10 max-w-2xl">
+                    DANENV provides cutting-edge laboratory services with unparalleled precision. From chemical supply to mentoring programs, we empower scientific breakthroughs.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#services" class="btn-glow bg-primary text-dark py-3 px-6 sm:py-4 sm:px-8 rounded-full text-base sm:text-lg font-semibold hover:bg-secondary transition-all">Explore Services</a>
+                    <a href="https://wa.me/+233 30 000 0000" class="btn-glow border border-primary py-3 px-6 sm:py-4 sm:px-8 rounded-full text-base sm:text-lg font-semibold text-primary hover:bg-primary/10"><i class="fab fa-whatsapp mr-2"></i>WhatsApp Us</a>
+                    <a href="#contact" class="btn-glow border border-primary py-3 px-6 sm:py-4 sm:px-8 rounded-full text-base sm:text-lg font-semibold text-primary hover:bg-primary/10">Contact Us</a>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full mix-blend-screen opacity-10 filter blur-3xl animate-blob"></div>
+                <div class="absolute bottom-0 left-0 w-72 h-72 bg-secondary rounded-full mix-blend-screen opacity-10 filter blur-3xl animate-blob animation-delay-2000"></div>
+                <div class="absolute top-1/3 left-1/4 w-56 h-56 bg-neon rounded-full mix-blend-screen opacity-15 filter blur-3xl animate-blob animation-delay-4000"></div>
+                
+                <div class="relative">
+                    <img src="lab.jpg" alt="Laboratory" class="w-full h-auto max-w-lg mx-auto rounded-2xl object-cover shadow-2xl" style="box-shadow: 0 25px 50px -12px rgba(14, 165, 233, 0.25);">
+                    <div class="absolute -bottom-6 -right-6 bg-gradient-to-br from-primary to-secondary w-48 h-48 rounded-xl z-20 floating"></div>
+                    <div class="absolute -top-6 -left-6 bg-gradient-to-br from-secondary to-primary w-32 h-32 rounded-xl z-20 floating" style="animation-delay: 2s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-20 px-6 md:px-8 bg-gradient-to-b from-dark to-mid">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="section-title text-4xl font-bold mb-4">Our <span class="text-primary">Services</span></h2>
+                <p class="max-w-2xl mx-auto text-xl text-light/80">
+                    Comprehensive laboratory solutions designed to meet the highest standards of scientific research and innovation.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://unsplash.com/photos/person-pouring-purple-liquid-on-clear-glass-container-JeInkKlI2Po" alt="Chemical Supply" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-flask text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Chemical Supply</h3>
+                        <p class="text-light/70 mb-4">
+                            Premium-grade chemicals with comprehensive safety documentation and technical support.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Chemical Supply</h3>
+                        <p class="mb-4">Over 500 certified compounds with purity guarantees</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Hazard class-specific packaging</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Safety Data Sheets</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Fast global delivery</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://images.unsplash.com/photo-1581094797205-5b2a2b0a3b1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Lab Setup" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-microscope text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Laboratory Setup</h3>
+                        <p class="text-light/70 mb-4">
+                            Custom laboratory design and installation services tailored to your research needs.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Laboratory Setup</h3>
+                        <p class="mb-4">Full-service laboratory design and implementation</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Industry-specific solutions</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Safety certification</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Equipment procurement</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Workshops" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-chalkboard-teacher text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Technical Workshops</h3>
+                        <p class="text-light/70 mb-4">
+                            Specialized training programs to enhance laboratory skills and safety awareness.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Technical Workshops</h3>
+                        <p class="mb-4">Hands-on training with industry experts</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Equipment certification</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Technique mastery</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Safety protocols</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://images.unsplash.com/photo-1543269664-76bc3997d9ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mentoring" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-graduation-cap text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Research Mentoring</h3>
+                        <p class="text-light/70 mb-4">
+                            One-on-one guidance for research projects from concept to publication.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Research Mentoring</h3>
+                        <p class="mb-4">Personalized scientific guidance</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Experimental design</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Data analysis</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Publication strategy</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://images.unsplash.com/photo-1581092921461-dabf4e0a0b1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Analytics" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-chart-line text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Analytical Services</h3>
+                        <p class="text-light/70 mb-4">
+                            Advanced analytical testing with state-of-the-art equipment and certified experts.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Analytical Services</h3>
+                        <p class="mb-4">Cutting-edge analysis techniques</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Chromatography</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Spectroscopy</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Mass spectrometry</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="service-card card bg-mid">
+                    <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Consulting" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4">
+                            <i class="fas fa-headset text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">Research Consulting</h3>
+                        <p class="text-light/70 mb-4">
+                            Expert consulting services to optimize your research strategy and outcomes.
+                        </p>
+                        <a href="#" class="text-primary font-semibold flex items-center">
+                            Learn more 
+                            <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                    <div class="service-overlay">
+                        <h3 class="text-2xl font-semibold mb-2">Research Consulting</h3>
+                        <p class="mb-4">Strategic guidance for research success</p>
+                        <ul class="mb-6">
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Protocol development</li>
+                            <li class="flex items-center mb-2"><i class="fas fa-check-circle text-primary mr-2"></i> Research optimization</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-2"></i> Quality assurance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 md:px-8 bg-dark">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Laboratory Equipment" class="rounded-3xl w-full h-auto">
+                    <div class="absolute -bottom-6 -left-6 bg-gradient-to-br from-primary to-secondary w-56 h-56 -z-10 rounded-2xl floating"></div>
+                    <div class="absolute -top-6 -right-6 bg-gradient-to-br from-secondary to-primary w-40 h-40 rounded-2xl floating" style="animation-delay: 2s;"></div>
+                </div>
+                
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">About <span class="text-primary">DANENV</span></h2>
+                    <p class="text-xl text-light/80 mb-6">
+                        Founded in 2012, DANENV has been at the forefront of laboratory innovation, providing comprehensive solutions to researchers worldwide.
+                    </p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mt-1 mr-4 flex-shrink-0">
+                                <i class="fas fa-lightbulb text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Innovative Approach</h3>
+                                <p class="text-light/70">
+                                    Our unique methodology combines cutting-edge technology with scientific rigor to deliver exceptional results.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mt-1 mr-4 flex-shrink-0">
+                                <i class="fas fa-user-shield text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Safety First</h3>
+                                <p class="text-light/70">
+                                    Safety protocols are embedded in every aspect of our operations, ensuring a secure research environment.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mt-1 mr-4 flex-shrink-0">
+                                <i class="fas fa-globe-americas text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Global Reach</h3>
+                                <p class="text-light/70">
+                                    We serve clients in over 40 countries with logistical systems designed for sensitive materials.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn-glow bg-primary text-dark py-3 px-6 rounded-full font-semibold inline-flex items-center">
+                        Learn About Our Process
+                        <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="py-20 px-4 md:px-8 bg-gradient-to-b from-mid to-dark">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <div class="stat-card p-8">
+                    <div class="text-primary text-5xl font-bold font-orbitron mb-2" id="counter1">12</div>
+                    <h3 class="text-xl font-semibold mb-2">Years Experience</h3>
+                    <p class="text-light/70">Dedicated to scientific excellence</p>
+                </div>
+                
+                <div class="stat-card p-8">
+                    <div class="text-secondary text-5xl font-bold font-orbitron mb-2" id="counter2">250</div>
+                    <h3 class="text-xl font-semibold mb-2">Global Clients</h3>
+                    <p class="text-light/70">Across all the regions in Ghana</p>
+                </div>
+                
+                <div class="stat-card p-8">
+                    <div class="text-neon text-5xl font-bold font-orbitron mb-2" id="counter3">98.7</div>
+                    <h3 class="text-xl font-semibold mb-2">Client Retention</h3>
+                    <p class="text-light/70">Highest in the industry</p>
+                </div>
+                
+                <div class="stat-card p-8">
+                    <div class="text-primary text-5xl font-bold font-orbitron mb-2" id="counter4">5000</div>
+                    <h3 class="text-xl font-semibold mb-2">Projects Completed</h3>
+                    <p class="text-light/70">With record accuracy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 md:px-8 bg-dark">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Contact <span class="text-primary">DANENV</span></h2>
+                <p class="max-w-2xl mx-auto text-xl text-light/80">
+                    Ready to elevate your research? Connect with our team for customized scientific solutions.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+                <div class="gradient-border">
+                    <form class="bg-mid p-8 rounded-2xl">
+                        <div class="mb-6">
+                            <label class="block text-light mb-2">Full Name</label>
+                            <input type="text" class="w-full bg-dark border border-mid rounded-lg py-3 px-4 text-light placeholder:text-light/50 focus:border-primary focus:outline-none transition">
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-light mb-2">Email Address</label>
+                                <input type="email" class="w-full bg-dark border border-mid rounded-lg py-3 px-4 text-light placeholder:text-light/50 focus:border-primary focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-light mb-2">Phone Number</label>
+                                <input type="tel" class="w-full bg-dark border border-mid rounded-lg py-3 px-4 text-light placeholder:text-light/50 focus:border-primary focus:outline-none transition">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-light mb-2">Service Interested In</label>
+                            <select class="w-full bg-dark border border-mid rounded-lg py-3 px-4 text-light placeholder:text-light/50 focus:border-primary focus:outline-none transition">
+                                <option>Chemical Supply</option>
+                                <option>Laboratory Setup</option>
+                                <option>Technical Workshops</option>
+                                <option>Research Mentoring</option>
+                                <option>Analytical Services</option>
+                                <option>Research Consulting</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label class="block text-light mb-2">Message</label>
+                            <textarea rows="4" class="w-full bg-dark border border-mid rounded-lg py-3 px-4 text-light placeholder:text-light/50 focus:border-primary focus:outline-none transition"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-glow w-full bg-primary text-dark py-4 rounded-lg font-semibold text-lg hover:bg-secondary transition-all">Send Message</button>
+                    </form>
+                </div>
+                
+                <div>
+                    <div class="bg-mid rounded-2xl p-8 h-full">
+                        <h3 class="text-2xl font-bold mb-6">Get In Touch</h3>
+                        <div class="space-y-6 mb-8">
+                            <div class="flex">
+                                <div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold mb-1">Our Headquarters</h4>
+                                    <p class="text-light/70">123 Research Way, Science Park, CA 90210</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone-alt text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold mb-1">Contact Number</h4>
+                                    <p class="text-light/70">+1 (800) 555-SCIENCE</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex">
+                                <div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-lg font-semibold mb-1">Email Address</h4>
+                                    <p class="text-light/70">contact@danenv-labs.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h3 class="text-xl font-bold mb-6">Working Hours</h3>
+                        <div class="bg-dark rounded-lg p-4 mb-6">
+                            <div class="flex justify-between items-center py-2 border-b border-mid">
+                                <span class="text-light/70">Monday - Friday</span>
+                                <span class="font-semibold">8:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="text-light/70">Saturday - Sunday</span>
+                                <span class="font-semibold">By Appointment</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-all">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-all">
+                                <i class="fab fa-linkedin-in text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-all">
+                                <i class="fab fa-facebook-f text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-all">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 px-4 md:px-8 bg-dark border-t border-mid">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-primary w-8 h-8 rounded-full mr-2"></div>
+                        <h2 class="text-xl font-bold font-orbitron">DANENV</h2>
+                    </div>
+                    <p class="text-light/70 mb-4">
+                        Cutting-edge laboratory solutions for the future of science.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"><i class="fab fa-twitter text-light/70 hover:text-primary"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in text-light/70 hover:text-primary"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f text-light/70 hover:text-primary"></i></a>
+                        <a href="#"><i class="fab fa-instagram text-light/70 hover:text-primary"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-light/70 hover:text-primary transition">Chemical Supply</a></li>
+                        <li><a href="#" class="text-light/70 hover:text-primary transition">Laboratory Setup</a></li>
+                        <li><a href="#" class="text-light/70 hover:text-primary transition">Technical Workshops</a></li>
+                        <li><a href="#" class="text-light/70 hover:text-primary transition">Research Mentoring</a></li>
+                    </ul>
+                </div>
+                
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
+                    <p class="text-light/70 mb-4">
+                        Subscribe to get the latest research insights and service updates.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your email address" class="bg-mid border border-mid rounded-l-lg py-2 px-4 text-light flex-grow focus:outline-none">
+                        <button class="bg-primary hover:bg-secondary text-dark py-2 px-4 rounded-r-lg font-medium transition-all">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-6 border-t border-mid text-center text-light/50 text-sm">
+                <p>&copy; 2025 DANENV Laboratory Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="mobile-menu" class="mobile-menu">
+        <a href="#hero" class="nav-item text-light hover:text-primary">Home</a>
+        <a href="#services" class="nav-item text-light hover:text-primary">Services</a>
+        <a href="#about" class="nav-item text-light hover:text-primary">About</a>
+        <a href="#stats" class="nav-item text-light hover:text-primary">Experience</a>
+        <a href="#contact" class="nav-item text-light hover:text-primary">Contact</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
