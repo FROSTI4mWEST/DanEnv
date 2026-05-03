@@ -1,0 +1,1 @@
+echo -e '# Security Policy\n\n## Reporting a Vulnerability\nPlease report security issues privately via email to security@yourdomain.com instead of opening a public issue.' > SECURITY.md
